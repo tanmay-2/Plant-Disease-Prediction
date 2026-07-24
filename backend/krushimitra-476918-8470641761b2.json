@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "krushimitra-476918",
+  "private_key_id": "8470641761b2a45f5d7d345c6570566385380a2a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDLek994MfcvjTn\nsFdnKlDrp3YKFYH/D7vSIHDBjAdYwfHdv1A2JG31SABxO0IbbwyrXGqRLns3FGSo\neVWIMVtzHB/FC5I/vCAjRFhh0yT2Sxix8u681efZ6Md5lJghpMRbowkNZmyey2yE\nXTGpcAgWxu6zs5LP0m6YuLkje7hNp1E6UU8SiKRihxAgOgAzSoRanCL7CuCD/s93\nKTezWyb7VFLr4/i7KIXUVSiZI9gn7y330I/8uNtTlIognCxjCElkd5p0U2SQYANv\nwaN/LdFN7lbRHN/vL5aApvY7YcI9InMybRSYfUmOnx9TIFqCekMq4QoPXwSG110z\nGvc+LRzzAgMBAAECggEAYoe0rHjHbx3v0m1ytXMpQiOSJinqDA+bXJH259Id0J4B\nt+YnOkCDum2GQU53oX8xvF0BAZJnefF3GJnAkDWOWfw5ahpDVHeNfGZhAeXTlSwi\nJjFD588Q+VUeGsKYtFnr94/IF2QMnwxUXPgfzzN/xz/HYN9I7Tex9GQmyobjZT4O\nEDjX9nMNSD6GSI/hxCrvL+AzlVZqs1rbUQpcFbOPsahNMuJ8YgRcmYtJx0P5cml8\nyS8TJArZVfTwLiAUoRtchmPmGfPiDeOhDL2RMoH0uXrQ7XnxZHfnY+xEOz4IuT68\nXMNsrgnxOn7eebjRQzh5JNbsdpGjOMUSif+eZdWV+QKBgQDr1asLUzG05aiHHN3s\nK0t05K6xbUFl57nFk9hcSIBmWu8u33ypR8jQY+IIT1zZn4qdo4r0J2tZ6WORDYK0\nUzcUTw50E2fKnhjlo9fFBlXKg9A3xlet6Yn7qBVxzzfcyjiCzPtRCBVADkVQvlBC\nQHC4qZ9aB+FmZrUr26l818ZKPQKBgQDc4Fza8O8mccuMvUIA8d0KMc7sU4U/5u53\n5VGru+mf24AmTj9SMHhIh7ULoflCxlq+sRb0rhcRVAFgsTLbcXtpbE2MppXZ5t+3\nczS8zwUw0GW4CvLlF/0ItYuN/mNx9EcGaiQX2bJEA7GXE7F5KgZHc3xraLgUWWvv\n3N3u33fm7wKBgQDRukDUX3Xy89H95lQNdSszlzMsIodoQr1Y0fQ1jVxyqifPPXy1\nZltVx5352eouts0lB43JN00mtoGPO76i8uYmr2+hFqjU7egiQKTgWJPu924yS7cp\nuGi3XnFDtw5s0YGUAQr2swOC5a4K8lSZtokIEADgpeVzlZ9Ek6KUnad/2QKBgQCm\nsxahjzGPPFc5syT7fY8rwIfBSQ/KOMpF5ucKy9n48jr3rhqQN1CwvOthCjALu5SF\nUzZWGIYEZ/haN6KAiFdyK3Ej9B4oxNyXofVtgnkSbFY43tqPGNm6FvpqglIfkROB\nvd3bukuWlYsU0KIjJhpzFrASiIhVo1+ZOoKtZC8kNQKBgQCJfMx5h9TJsc9JSNZH\nu6BPsBhdQfO1QjMv5Mozr/bX1LRCmZX91xqklrJt27sx2APYlJJDY9pG7DSfnRuX\n5KWNLef2dyuQSH/n7Uo/PUKxolQojmtHV5rwNNnfLBUHvVD0n57Si9I8RpM2chmW\nZlWUSnUH5BsdUr4zkM9xQPS0/w==\n-----END PRIVATE KEY-----\n",
+  "client_email": "krushimitra-service@krushimitra-476918.iam.gserviceaccount.com",
+  "client_id": "102716510418374167880",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/krushimitra-service%40krushimitra-476918.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
